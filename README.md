@@ -1,3 +1,9 @@
+# ⚠️ Moved: Padel Rival now lives in one repo
+
+This older repo was merged into **[ogstreamz196/PADEL-RIVAL-REACT](https://github.com/ogstreamz196/PADEL-RIVAL-REACT)** on 30 Nov 2026 (its marketing videos and database history are all there). Please make every change there; this repo is kept only as a record.
+
+---
+
 # Padel Rivals Arena
 
 Build a mobile-first PWA called Padel Rival — a social and competitive gamification platform for padel players.
